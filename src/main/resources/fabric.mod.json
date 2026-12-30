@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "sprinklehud",
+  "version": "${version}",
+  "name": "SprinkleHUD",
+  "description": "Lightweight HUD. Right Shift opens the menu.",
+  "icon": "assets/sprinklehud/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.sprinklehud.SprinkleHud"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
